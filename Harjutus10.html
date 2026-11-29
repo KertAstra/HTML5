@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H10</title>
+</head>
+<body>
+    <h1><strong>ÕPILASE REGISTREERIMISVORM</strong></h1>
+    <fieldset>
+        <legend>Isikuandmed</legend>
+        <form action="/submit_page" method="get">
+            <p>
+                <label for='eesnimi'>Eesnimi<br></label>
+                <input id='eesnimi' name='eesnimi' type='text' maxlength="30" placeholder="Mario" required>
+            </p>
+        </form>
+        <form action="/submit_page" method="get">
+            <p>
+                <label for='perenimi'>Perenimi<br></label>
+                <input id='perenimi' name='perenimi' type='text' maxlength="30" placeholder="Metshein" required>
+            </p>
+            <p>
+                <label for='sünnikuupäev'>Sünnikuupäev<br></label>
+                <input id='sünnikuupäev' name='sünnikuupäev' type='date' min="1950-01-01" max="2025-12-31" value="YYYY-MM-DD" required>
+            </p>
+           <p>
+                <label for='sugu'>Sugu<br></label>
+                <input  name='n' type='radio' value="naine" required> Naine
+                <input id='m' name='sugu' type='radio' value="mees" required> Mees
+                <input id='mu' name='sugu' type='radio' value="muu" required> Muu
+            </p>
+            <p>
+                <label for='epost'>E-post<br></label>
+                <input id='epost' name='epost' type='text' maxlength="100" placeholder="nimi@kool.ee" required>
+            </p>
+            <p>
+                <label for='telefon'>Telefoninumber<br></label>
+                <input id='telefon' name='telefon' type='tel' pattern="ˇ\+372\s?\d{7,}$)" required>
+            </p>
+        </form>
+    </fieldset>
+</body>
+</html>
+                <button type="submit">Kliki</button>
