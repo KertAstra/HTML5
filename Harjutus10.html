@@ -14,32 +14,80 @@
                 <label for='eesnimi'>Eesnimi<br></label>
                 <input id='eesnimi' name='eesnimi' type='text' maxlength="30" placeholder="Mario" required>
             </p>
-        </form>
-        <form action="/submit_page" method="get">
             <p>
                 <label for='perenimi'>Perenimi<br></label>
                 <input id='perenimi' name='perenimi' type='text' maxlength="30" placeholder="Metshein" required>
             </p>
             <p>
                 <label for='sünnikuupäev'>Sünnikuupäev<br></label>
-                <input id='sünnikuupäev' name='sünnikuupäev' type='date' min="1950-01-01" max="2025-12-31" value="YYYY-MM-DD" required>
+                <input id='sünnikuupäev' name='sünnikuupäev' type='date' min="1950-01-01" max="2025-12-31" value="2026-11-30" required>
             </p>
            <p>
-                <label for='sugu'>Sugu<br></label>
-                <input  name='n' type='radio' value="naine" required> Naine
-                <input id='m' name='sugu' type='radio' value="mees" required> Mees
-                <input id='mu' name='sugu' type='radio' value="muu" required> Muu
+                Sugu<br>
+                <input id="n" name="sugu" type="radio" value="naine" required>
+                <label for="n">Naine</label>
+                <input id="m" name="sugu" type="radio" value="mees" required>
+                <label for="m">Mees</label>
+                <input id="mu" name="sugu" type="radio" value="muu" required>
+                <label for="mu">Muu</label>
+
             </p>
+        </form>
+    </fieldset>
+    <fieldset>
+        <legend>Kontakt</legend>
+        <form action="/submit_page" method="get">
             <p>
                 <label for='epost'>E-post<br></label>
-                <input id='epost' name='epost' type='text' maxlength="100" placeholder="nimi@kool.ee" required>
+                <input id='epost' name='epost' type='email' maxlength="100" placeholder="nimi@kool.ee" required>
             </p>
             <p>
                 <label for='telefon'>Telefoninumber<br></label>
-                <input id='telefon' name='telefon' type='tel' pattern="ˇ\+372\s?\d{7,}$)" required>
+                <input id='telefon' name='telefon' type='tel' pattern="ˇ\+372\s?\d{7,}$)" placeholder="+372 51234567" required>
+            </p>
+            <p>
+                <label for="aadress">Aadress</label><br>
+                <textarea id="aadress" name="aadress" rows="4" cols="30" placeholder="Tänav, maja, korter" required></textarea>
+            </p>
+            <p>
+                <label for='koht'>Linn / asula<br></label>
+                <input id='koht' name='koht' type='text' maxlength="30" placeholder="Tallinn" required>
+            </p>
+            <p>
+                <label for='post'>Postiindeks<br></label>
+                <input id='post' name='post' type='text' pattern="ˇ\d{5}$)" placeholder="10111" required>
+            </p>
+            <p>
+                <label>Riik<br></label>
+                <input value="Eesti" disabled>
+            </p>
+        </form> 
+    </fieldset>
+    <fieldset>
+        <legend>Muu info</legend>
+        <form>
+            <p>
+                <label>Hobid<br></label>
+                <input type="checkbox"  name="joonistamine" id="jon" value="joonistamine"> Joonistamine
+                <input type="checkbox"  name="joonistamine" id="jon" value="joonistamine"> Joonistamine
+                <input type="checkbox"  name="joonistamine" id="jon" value="joonistamine"> Joonistamine
+                <input type="checkbox"  name="joonistamine" id="jon" value="joonistamine"> Joonistamine
+            </p>
+        </form>
+    </fieldset>
+
+    <fieldset>
+        <legend>Nõustumine</legend>
+        <form>
+            <p>
+                <input type="checkbox"  name="joonistamine" id="jon" value="joonistamine"> Joonistamine
             </p>
         </form>
     </fieldset>
 </body>
 </html>
                 <button type="submit">Kliki</button>
+                <label for='sugu'>Sugu<br></label>
+                <input id="n" type='radio' value="naine" required> Naine
+                <input id='m' name='sugu' type='radio' value="mees" required> Mees
+                <input id='mu' name='sugu' type='radio' value="muu" required> Muu
