@@ -69,9 +69,25 @@
             <p>
                 <label>Hobid<br></label>
                 <input type="checkbox"  name="joonistamine" id="jon" value="joonistamine"> Joonistamine
-                <input type="checkbox"  name="joonistamine" id="jon" value="joonistamine"> Joonistamine
-                <input type="checkbox"  name="joonistamine" id="jon" value="joonistamine"> Joonistamine
-                <input type="checkbox"  name="joonistamine" id="jon" value="joonistamine"> Joonistamine
+                <input type="checkbox"  name="laulmine" id="laulmine" value="laulmine"> Laulmine
+                <input type="checkbox"  name="tantsimine" id="tantsimine" value="tantsimine"> Tantsimine
+                <input type="checkbox"  name="kokkamine" id="kokkamine" value="kokkamine"> Kokkamine
+            </p>
+            <p>
+                <label for='muuhobi'>Muu:</label>
+                <input id='muuhobi' name='muuhobi' type='text' maxlength="30" placeholder="täpsusta (kuni30 tähemärki)" required>
+            </p>
+            <p>
+                <label for='isiklikveebileht'>Isiklik veebileht<br></label>
+                <input id='isiklikveebileht' name='isiklikveebileht' type='url' placeholder="https://minuleht.ee" required>
+            </p>
+            <p>
+                <label for='värv'>Eelistatud teemavärv (valikuline)<br></label>
+                <input id='värv' name='värv' type='color' value="#0155fe">
+            </p>
+            <p>
+                <label for='doc'>Dokumendid (PDF või pilt)<br></label>
+                <input id='doc' name='doc' type='file' accept=".pdf,image/*" required>
             </p>
         </form>
     </fieldset>
@@ -80,14 +96,13 @@
         <legend>Nõustumine</legend>
         <form>
             <p>
-                <input type="checkbox"  name="joonistamine" id="jon" value="joonistamine"> Joonistamine
+                <input type="checkbox"  name="kinnitus" id="kinnitus" value="kinnitus"> Kinnitan, et esitatud andmed on õiged ja luban nende töötlemist vastavalt kooli tingimustele.
             </p>
         </form>
     </fieldset>
 </body>
 </html>
-                <button type="submit">Kliki</button>
-                <label for='sugu'>Sugu<br></label>
-                <input id="n" type='radio' value="naine" required> Naine
-                <input id='m' name='sugu' type='radio' value="mees" required> Mees
-                <input id='mu' name='sugu' type='radio' value="muu" required> Muu
+                <center>
+                    <button type="submit">Saada</button>
+                    <button type="reset">T]hjenda</button>
+                </center>
