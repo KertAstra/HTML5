@@ -1,63 +1,77 @@
-/* kommentaar üldine */
-*{
-    background-color: #ededed;
+* {
     font-family: Arial, Helvetica, sans-serif;
     padding: 0;
     margin: 0;
 }
 
+body {
+    background-color: #ededed;
+}
+
 /* kommentaar kogus */
-.container{
+.container {
     max-width: 800px;
     margin: auto;
-    background-color: #ffff;
+    background-color: #ffffff;
 }
+
 /* kommentaar Päis */
-.header{
+.header {
     background-color: #5a5959;
-    color: #fff;
+    color: #ffffff;
     line-height: 100px;
     padding-left: 20px;
 }
 
-.nav{
-    background-color: #000;
+.nav {
+    background-color: #000000;
     display: block;
-    list-style-type: none;
     height: 60px;
     line-height: 60px;
 }
 
-.nav li{
+.nav ul {
+    list-style-type: none;
+}
+
+.nav li {
     float: left;
     padding-left: 20px;
 }
-.nav a{
-    color: #fff;
+
+.nav a {
+    color: #ffffff;
     text-decoration: none;
 }
-.nav a:hover{
+
+.nav a:hover {
     text-decoration: underline;
-    color: a3a3a3;
+    color: #a3a3a3;
 }
+
 /* kommentaar Sisu */
-.content{
-    background-color: #ffff;
+.content {
+    background-color: #ffffff;
     padding: 20px;
     line-height: 24px;
 }
-h2, p{
-    margin: 20px;
+
+.content h2, .content p {
+    margin: 20px 0;
 }
-.content img{
+
+.content img {
     width: 100%;
 }
-.content ul{
+
+.content ul {
     margin-left: 20px;
 }
-.footer{
-    background-color: #000;
-    color: #fff;
-    line-height: 100px;
-}
+
 /* kommentaar Jalus */
+.footer {
+    background-color: #000000;
+    color: #ffffff;
+    line-height: 100px;
+    padding-left: 20px;
+}
